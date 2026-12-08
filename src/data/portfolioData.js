@@ -15,7 +15,7 @@ export const profile = {
   phone: '+91 8008075869',
   portfolioUrl: 'https://charan-portfolio-steel.vercel.app/',
   resumeUrl:
-    'https://drive.google.com/file/d/1vzt6ScvSfeioINgeULgJ6APAhNJ49QY6/view?usp=sharing',
+    'https://drive.google.com/file/d/1-YVDzKVlcs1Lzh4CDYwCZgislWG7mj59/view?usp=sharing',
   socials: [
     { label: 'GitHub', href: 'https://github.com/charan2006' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/charan-sattarapu-b57965338/' },

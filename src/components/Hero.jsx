@@ -92,7 +92,9 @@ export default function Hero() {
           <div className="hero-portrait">
             <span className="hero-ring" aria-hidden="true" />
             <span className="hero-ring hero-ring-2" aria-hidden="true" />
-            <img src={profilePic} alt={profile.name} className="hero-photo" />
+            <div className="hero-photo-frame">
+              <img src={profilePic} alt={profile.name} className="hero-photo" />
+            </div>
             <span className="float-chip chip-react">React</span>
             <span className="float-chip chip-node">Node</span>
             <span className="float-chip chip-ai">Gen&nbsp;AI</span>
