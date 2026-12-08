@@ -1,133 +1,172 @@
-// ── Real details pulled from Charanjeet's resume ──
-// Edit anything here anytime; components read straight from this file.
+// ── Content for the portfolio ──
+// Sourced from Charanjeet's resume. Edit anything here; components read from this file.
 
 export const profile = {
   name: 'Charanjeet Sattarapu',
-  role: 'Full-Stack Web Developer',
+  role: 'Full-Stack Developer',
+  headline: ['Full-Stack Developer', 'AI Integrations', 'MERN Stack', 'Product-minded Builder'],
   tagline:
-    'Building responsive, thoughtful interfaces — and exploring how AI can make them smarter.',
-  location: 'Hyderabad, India',
+    'I ship deployed products end to end — event platforms, generative-AI prep tools and real-time computer-vision APIs.',
+  summary:
+    'Full-stack developer who ships deployed products end to end: an event platform, a generative-AI placement prep app, and a real-time facial and speech analysis API. Algoleap intern on Sivett, where regression testing and UI design kept hiring workflows reliable.',
+  location: 'Secunderabad, India',
+  availability: 'Open to full-stack & AI roles',
   email: 'charan.sattarapu@gmail.com',
   phone: '+91 8008075869',
-  resumeUrl: 'https://drive.google.com/file/d/1vzt6ScvSfeioINgeULgJ6APAhNJ49QY6/view?usp=sharing', // add a link to your PDF resume here
+  portfolioUrl: 'https://charan-portfolio-steel.vercel.app/',
+  resumeUrl:
+    'https://drive.google.com/file/d/1vzt6ScvSfeioINgeULgJ6APAhNJ49QY6/view?usp=sharing',
   socials: [
     { label: 'GitHub', href: 'https://github.com/charan2006' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/charan-sattarapu-b57965338/' },
+    { label: 'Live site', href: 'https://charan-portfolio-steel.vercel.app/' },
   ],
 }
 
 export const about = {
   paragraphs: [
-    "I’m a passionate Full-Stack Web Developer who enjoys transforming ideas into modern, scalable web applications. I specialize in building responsive user interfaces with React.js and developing secure, high-performance backends using Node.js, Express.js, and MongoDB.",
-    "I have hands-on experience integrating REST APIs, authentication systems, and third-party services to create dynamic, data-driven applications. Whether it’s a portfolio website, an AI-powered tool, or a complete CRUD application, I focus on writing clean, maintainable code and delivering seamless user experiences.",
-    "Currently, I’m expanding my expertise in AI integration, advanced React, and scalable backend architecture, while actively building real-world projects that solve meaningful problems. I’m always eager to learn new technologies, collaborate with others, and take on challenging opportunities that help me grow as a developer.",
+    'I specialise in building responsive interfaces with React.js and secure, high-performance backends with Node.js, Express.js, MongoDB and Supabase — wiring in REST APIs, authentication and third-party services to make applications genuinely data-driven.',
+    'Lately I spend most of my time on the AI side of that work: generative-AI question engines, in-browser code execution, and MediaPipe pipelines for facial and speech analysis. Clean, maintainable code and interfaces that feel effortless are the non-negotiables.',
   ],
   stats: [
-    { value: '3rd Yr', label: 'B.Tech CSE, Sreenidhi University' },
-    { value: '4+', label: 'projects shipped' },
-    { value: '2', label: 'hackathons' },
+    { value: 9.25, decimals: 2, suffix: '', label: 'CGPA · B.Tech CSE' },
+    { value: 3, decimals: 0, suffix: '', label: 'Products deployed live' },
+    { value: 4, decimals: 0, suffix: '+', label: 'Full-stack projects built' },
+    { value: 2, decimals: 0, suffix: '', label: 'Hackathons competed' },
   ],
 }
 
 export const skillGroups = [
   {
     label: 'Languages',
-    skills: ['HTML', 'CSS', 'JavaScript', 'Python', 'Java', 'C++'],
+    skills: ['C++', 'Java', 'Python', 'JavaScript', 'SQL'],
   },
   {
-    label: 'Front-End',
-    skills: ['Responsive Web Design', 'CSS', 'React.js', 'Single Page Applications (SPA)'],
+    label: 'Frameworks & Libraries',
+    skills: ['React', 'Node.js', 'Express.js', 'Tailwind CSS'],
   },
   {
-    label: 'Back-End',
-    skills: ['MongoDB', 'Node.js', 'Express.js','JWT Authentication'],
+    label: 'Databases',
+    skills: ['MySQL', 'MongoDB', 'Supabase'],
   },
   {
-    label: 'Tools',
-    skills: ['Git', 'GitHub', 'VS Code','Postman','Vite','Vercel'],
+    label: 'Tools & Platforms',
+    skills: ['Git', 'GitHub', 'Postman', 'Vite', 'Vercel'],
   },
   {
-    label: 'Currently Learning',
-    skills: ['AI', 'API integrations'],
+    label: 'AI & Testing',
+    skills: [
+      'Generative AI',
+      'Computer Vision',
+      'MediaPipe',
+      'REST APIs',
+      'JWT',
+      'API Testing',
+      'Regression Testing',
+    ],
+  },
+  {
+    label: 'Spoken',
+    skills: ['English', 'Hindi', 'Telugu'],
   },
 ]
 
 export const projects = [
   {
-    title: 'AI-Powered Smart Todo Application',
+    title: 'A-Event-O',
+    tagline: 'Event lifecycle platform',
     description:
-      'Built a full-stack AI-powered task management application using the MERN stack (MongoDB, Express.js, React.js, and Node.js). Integrated the Grok AI API to enable users to create, organize, update, and manage tasks through natural language commands. Designed a responsive and intuitive interface with secure authentication, real-time CRUD operations, and intelligent task automation.',
-    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Grok API', 'JWT Authentication', 'REST APIs', 'CSS'],
-    link: 'https://todo-frontend-coral-chi.vercel.app/todos',
+      'Unified the entire event lifecycle — planning, approvals, registration, attendance, feedback and certificates — in one platform. Students discover events, register solo or in teams, join waitlists and download certificates, while admins, faculty coordinators and student organisers get dedicated dashboards for creation, registrations, attendance, communications, budgets and certificates.',
+    tags: [
+      'Full-Stack Web',
+      'Role-Based Dashboards',
+      'Notifications',
+      'Waitlists',
+      'Certificates',
+    ],
+    link: 'http://163.223.191.52/',
+    linkLabel: 'Live demo',
   },
-//   {
-//     title: 'Spotify Clone',
-//     description:
-//       'A static, Spotify-inspired website built with HTML and CSS, with responsive layouts using Flexbox and media queries.',
-//     tags: ['HTML', 'CSS'],
-//     link: 'https://github.com/charan2006/Spotify-replica.git',
-//   },
+  {
+    title: 'PlacePrep',
+    tagline: 'Generative-AI placement prep',
+    description:
+      'Replaced a stack of separate prep tools with one workflow that unifies planning, practice and coding. Builds a personalised plan from each student’s target role, timeline and skill level, generates aptitude, technical and coding questions at adjustable difficulty with generative AI, and includes an in-browser coding interface to write, run and test solutions against test cases.',
+    tags: ['Full-Stack Web', 'Generative AI', 'In-Browser Code Execution'],
+    link: 'https://placeprep-frontend-lac.vercel.app/',
+    linkLabel: 'Live demo',
+  },
   {
     title: 'AMPUS',
+    tagline: 'Real-time facial + speech analysis',
     description:
-      'A real-time facial and speech analysis API using MediaPipe to generate accurate heatmaps and perform speech analysis for enhanced emotion and behavior detection.',
-    tags: ['MediaPipe', 'Python', 'Computer Vision'],
-    link: 'https://github.com/charan2006/AMPUS.git',
+      'A real-time emotion and behaviour detection API that pairs MediaPipe facial-landmark heatmaps with vocal features for stronger recognition, and speeds up inference across the multimodal facial + speech pipeline.',
+    tags: ['Python', 'MediaPipe', 'Computer Vision', 'REST APIs'],
+    link: 'https://github.com/charan2006/AMPUS',
+    linkLabel: 'View code',
   },
   {
-    title: 'KhetiSahay',
+    title: 'Smart Todo',
+    tagline: 'Natural-language task manager',
     description:
-      'A smart agriculture platform that helps farmers detect plant diseases, track market prices, monitor weather conditions, and get crop recommendations based on climate and soil.',
-    tags: ['Web App', 'Agri-Tech'],
-    link: 'https://github.com/charan2006/khetisahay.git',
+      'A full-stack MERN task manager with Grok AI wired in, so tasks can be created, organised and updated in natural language. Secure JWT auth, real-time CRUD and a responsive interface built for daily use.',
+    tags: ['React', 'Node.js', 'MongoDB', 'Grok API', 'JWT'],
+    link: 'https://todo-frontend-coral-chi.vercel.app/todos',
+    linkLabel: 'Live demo',
   },
 ]
+
 export const workExperience = [
-
   {
-    role: "Full-Stack Web Developer Intern",
-    company: "AlgoLeap Technologies",
-    period: "Jun 2025 – Sep 2025",
-    description:
-      "Worked on Sivett, a candidate hiring platform covering resume scoring, interviews, and related hiring workflows. Developed a regression test suite to verify that existing features keep working as the platform evolves. Worked on the UI design of the platform."
+    role: 'AI & Web Development Intern',
+    company: 'Algoleap',
+    location: 'On-site · Hyderabad',
+    period: 'Jun 2026 — Sep 2026',
+    summary:
+      'Worked on Sivett, a candidate hiring platform covering resume scoring, interviews and the workflows around them.',
+    achievements: [
+      'Protected resume scoring and interview workflows from regressions with a new automated test suite.',
+      'Made interview sessions safer to ship by validating the candidate-facing session API with Postman.',
+      'Shaped how users move through resume scoring and interviews by designing Sivett’s UI.',
+    ],
+    tools: ['Postman', 'API Testing', 'Regression Testing', 'UI Design', 'Sivett'],
   },
+]
 
-];
-
-// Education + hackathons, shown in the "Journey" timeline section
-export const experience = [
-
+export const education = [
   {
-    role: 'B.Tech, Computer Science & Engineering ',
+    role: 'B.Tech, Computer Science & Engineering',
     company: 'Sreenidhi University, Hyderabad',
-    period: '2024 — Present · 3rd Year - CGPA: 9.25/10.0',
-    description: 'Building projects and learning AI and API integration alongside coursework.',
+    period: '2024 — 2028',
+    metric: 'CGPA 9.25',
+    description:
+      'Building and shipping full-stack products alongside coursework, with a focus on AI and API integration.',
   },
   {
-    role: 'Techathon 2.0',
-    company: 'Hackathon Participant',
-    period: '',
-    description: 'Competed in a hackathon focused on rapid prototyping and problem-solving.',
+    role: 'Techathon 2.0 · RAMpage V2.6',
+    company: 'Hackathon participant',
+    period: 'Hackathons',
+    metric: '2 builds',
+    description:
+      'Rapid prototyping and pitching under time pressure — problem framing, build, demo.',
   },
   {
-    role: 'RAMpage V2.6',
-    company: 'Hackathon Participant',
-    period: '',
-    description: 'Built and pitched a project under time pressure alongside a team.',
-  },
-  {
-    role: 'Intermediate (MPC) ',
+    role: 'Intermediate (MPC)',
     company: 'Narayana Junior College, Hyderabad',
-    period: '2024 — 96.4%',
-    description: 'Completed pre-university studies in Maths, Physics, and Chemistry.',
+    period: '2024',
+    metric: '96.4%',
+    description: 'Pre-university studies in Maths, Physics and Chemistry.',
   },
   {
-    role: 'Secondary Schooling  ',
+    role: 'Secondary Schooling',
     company: 'Sri Chaitanya School, Hyderabad',
-    period: '2022 — 89%',
+    period: '2022',
+    metric: '89%',
     description: '',
   },
 ]
 
-// Shown as chips in the Skills section footer
+// Kept for the older Experience component if it is ever used again.
+export const experience = education
+
 export const certifications = ['DSA & Web Development — Apna College']

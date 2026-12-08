@@ -1,23 +1,55 @@
+import { useState } from 'react'
 import { profile } from '../data/portfolioData'
+import { useInView } from '../hooks/useInView'
 
 export default function Contact() {
+  const [ref, inView] = useInView({ threshold: 0.25 })
+  const [copied, setCopied] = useState(false)
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(profile.email)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      window.location.href = `mailto:${profile.email}`
+    }
+  }
+
   return (
     <section id="contact">
       <div className="container">
-        <div className="contact-box">
-          <span className="eyebrow" style={{ justifyContent: 'center' }}>Contact</span>
-          <h2 style={{ marginTop: 14 }}>
-            Let's build something <span className="gradient-text">intelligent</span> together
+        <div ref={ref} className={`contact-box reveal ${inView ? 'is-visible' : ''}`}>
+          <div className="contact-glow" aria-hidden="true" />
+          <span className="eyebrow">06 — Contact</span>
+          <h2>
+            Let's build something
+            <br />
+            <em>worth shipping.</em>
           </h2>
-          <p style={{ marginTop: 14 }}>
-            Open to new roles, collaborations, and interesting problems.
+          <p className="contact-sub">
+            Open to full-stack and AI-focused roles, collaborations and interesting problems.
           </p>
 
           <div className="contact-links">
-            <a className="btn btn-primary" href={`mailto:${profile.email}`}>Say hello</a>
-            {profile.socials.map((s) => (
-              <a className="btn btn-ghost" href={s.href} key={s.label} target="_blank" rel="noreferrer">
-                {s.label}
+            <button className="btn btn-primary" onClick={copyEmail} type="button">
+              {copied ? 'Email copied ✓' : profile.email}
+            </button>
+            <a className="btn btn-ghost" href={`tel:${profile.phone.replace(/\s/g, '')}`}>
+              {profile.phone}
+            </a>
+          </div>
+
+          <div className="contact-socials">
+            {profile.socials.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {social.label}
+                <span aria-hidden="true">↗</span>
               </a>
             ))}
           </div>
